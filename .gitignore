@@ -1,0 +1,11 @@
+node_modules/
+dist/
+reports/
+test-results/
+allure-results/
+.playwright-mcp/
+playwright-report/
+auth/*.json
+.env
+*.log
+.DS_Store

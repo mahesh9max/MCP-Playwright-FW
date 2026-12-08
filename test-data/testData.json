@@ -1,0 +1,6 @@
+{
+  "validUsername": "standard.user",
+  "validPassword": "ChangeMe123!",
+  "invalidUsername": "missing.user",
+  "invalidPassword": "incorrect-password"
+}
