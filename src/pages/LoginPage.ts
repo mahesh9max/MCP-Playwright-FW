@@ -6,6 +6,8 @@ export class LoginPage {
   readonly locators: LoginLocators;
   private readonly waits: WaitUtils;
 
+
+  
   constructor(private readonly page: Page) {
     this.locators = new LoginLocators(page);
     this.waits = new WaitUtils(page);
